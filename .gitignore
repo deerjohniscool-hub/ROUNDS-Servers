@@ -1,0 +1,27 @@
+# Build outputs
+Build/
+bin/
+obj/
+Package/
+*.zip
+
+# IDE files
+.vs/
+.idea/
+*.sln
+*.user
+*.suo
+
+# OS files
+Thumbs.db
+.DS_Store
+
+# Local config
+*.local.props
+*.local.targets
+
+# Logs
+*.log
+
+# NuGet
+packages/

@@ -1,0 +1,11 @@
+{
+  "name": "ROUNDS-Servers",
+  "version_number": "1.0.0",
+  "website_url": "https://github.com/deerjohniscool-hub/ROUNDS-Servers",
+  "description": "Peer-to-peer workshop mod sharing for ROUNDS. Browse lobbies, see what mods other players have, and install missing mods directly from Thunderstore. No server required - works entirely through Steam P2P networking.",
+  "dependencies": [
+    "BepInEx-BepInExPack_ROUNDS-5.4.1900",
+    "willis81808-UnboundLib-3.2.14",
+    "willis81808-MMHook-1.0.0"
+  ]
+}
